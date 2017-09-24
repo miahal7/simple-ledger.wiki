@@ -9,7 +9,8 @@
 3. Push Docker image to Docker Hub:
 `docker push <username>/<image>:<version>`
 
-4. ssh to server and git pull (only really need docker-compose.yml)
+4a. If docker-compose.yml has been edited then push to github.
+4b. ssh to server and git pull (only really need docker-compose.yml)
 
 5. `docker-compose up`
 
